@@ -1,0 +1,49 @@
+body { margin: 0; font-family: "Orbitron", sans-serif; background-color: #0a001a; color: #fff; display: flex; flex-direction: column; min-height: 100vh; }
+
+.container { display: flex; flex: 1; }
+
+/* ====== SIDEBAR ====== */
+.sidebar { width: 220px; background: linear-gradient(180deg, #5c00ff, #8b00ff); box-shadow: 0 0 15px #a200ff; padding: 1rem; display: flex; flex-direction: column; align-items: center; }
+
+.sidebar h2 { margin: 1rem 0 2rem; color: #00ff80; }
+
+.menu-btn { background: none; border: 1px solid #8b00ff; color: #fff; margin: 0.5rem 0; padding: 0.7rem 1rem; width: 100%; border-radius: 10px; cursor: pointer; transition: 0.3s; font-weight: bold; }
+
+.menu-btn:hover,
+.menu-btn.active { background-color: #00ff80; color: #0a001a; box-shadow: 0 0 10px #00ff80; }
+
+/* ====== MAIN CONTENT ====== */
+.main-content { flex: 1; padding: 2rem; }
+
+header { text-align: center; margin-bottom: 2rem; }
+
+header h1 { color: #a200ff; }
+
+.dashboard-section { display: none; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
+
+.dashboard-section.active { display: flex; }
+
+.card { background: rgba(50, 0, 100, 0.3); border: 1px solid #a200ff; border-radius: 15px; padding: 1rem; width: 220px; text-align: center; box-shadow: 0 0 15px #8b00ff; transition: transform 0.3s ease; }
+
+.card:hover { transform: scale(1.05); }
+
+.card h3 { color: #00ff80; }
+
+/* Barra de progresso */
+.barra-progresso { width: 100%; height: 12px; background-color: rgba(255, 255, 255, 0.1); border-radius: 10px; margin-top: 0.5rem; }
+
+.progresso { height: 100%; width: 0; background-color: #00ff80; border-radius: 10px; transition: width 1s ease; }
+
+/* ====== FOOTER ====== */
+footer { text-align: center; padding: 1rem; font-size: 0.9rem; color: #aaa; background: rgba(50, 0, 100, 0.2); }
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 768px) { .container { flex-direction: column; }
+
+  .sidebar { width: 100%; flex-direction: row; justify-content: space-around; }
+
+  .menu-btn { width: auto; flex: 1; }
+
+  .main-content { padding: 1rem; }
+
+  .card { width: 90%; } }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard Comercial</title>
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+<div class="container">
+<aside class="sidebar">
+<h2>SuperVarejo</h2>
+<nav>
+<button class="menu-btn active" data-section="vendas">📈 Vendas</button>
+<button class="menu-btn" data-section="produtos">🛍️ Produtos</button>
+<button class="menu-btn" data-section="clientes">👥 Clientes</button>
+</nav>
+</aside>
+
+<main class="main-content">
+<header>
+<h1 id="titulo-secao">📈 Vendas</h1>
+<p>Painel interativo para controle comercial</p>
+</header>
+
+<section id="vendas" class="dashboard-section active">
+<div class="card destaque">
+<h3>Total de Vendas</h3>
+<p id="valor-vendas">R$ 12.500</p>
+</div>
+<div class="card">
+<h3>Vendas Hoje</h3>
+<p id="vendas-hoje">R$ 850</p>
+</div>
+<div class="card">
+<h3>Meta Mensal</h3>
+<p id="meta">80%</p>
+<div class="barra-progresso">
+<div id="barra" class="progresso"></div>
+</div>
+</div>
+</section>
+
+<section id="produtos" class="dashboard-section">
+<div class="card">
+<h3>Produtos em Estoque</h3>
+<p>145</p>
+</div>
+<div class="card">
+<h3>Produtos Esgotados</h3>
+<p>5</p>
+</div>
+<div class="card">
+<h3>Mais Vendido</h3>
+<p>Fone Bluetooth ZX-9</p>
+</div>
+</section>
+
+<section id="clientes" class="dashboard-section">
+<div class="card">
+<h3>Clientes Ativos</h3>
+<p>312</p>
+</div>
+<div class="card">
+<h3>Novos Clientes</h3>
+<p>27</p>
+</div>
+<div class="card">
+<h3>Avaliação Média</h3>
+<p>⭐ 4.8 / 5</p>
+</div>
+</section>
+</main>
+</div>
+  
+<footer>
+<p>Desenvolvido por Jhonatas Augusto — Portfólio Dev Web Front-End</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
